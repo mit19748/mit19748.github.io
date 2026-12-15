@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>關於我們 - 職人烘焙坊</title>
+    <script src="js/app.js" defer></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cabin&family=Herr+Von+Muellerhoff&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&family=Poiret+One&family=Source+Sans+Pro:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 頁首導覽列 -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                    <i class="fas fa-times"></i>
+                </div>
+                <a href="index.html" class="logo">職人烘焙坊</a>
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">首頁</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link active">關於我們</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html#reservation" class="nav-link">線上訂位</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主視覺區塊 -->
+    <section class="hero small-size-hero" id="hero">
+    </section>
+
+    <!-- 關於我們區塊 1 -->
+    <section class="about">
+        <div class="container">
+            <div class="row">
+                <div class="description padding-right animate-left">
+                    <div class="global-headline">
+                        <h2 class="sub-headline">
+                            細讀
+                        </h2>
+                        <h3 class="headline headline-dark">品牌故事</h3>
+                        <div class="asterisk"><i class="fas fa-asterisk"></i></div>
+                    </div>
+                    <p>職人烘焙坊誕生於對純粹麵香的熱愛。我們相信，好的麵包不需要繁複的化學添加，只需要時間的淬鍊、優質的小麥粉，以及雙手揉製的溫度。</p>
+                    <p>從培養天然魯邦種酵母開始，我們細心照料每一批麵糰的呼吸與發酵，只為在出爐那一刻呈現最動人的金黃色澤與酥脆外皮。</p>
+                </div>
+                <div class="image animate-right">
+                    <img class="animate-top" src="images/about-img-2.jpeg" alt="手工吉拿棒與甜點">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 關於我們區塊 2 -->
+    <section class="about">
+        <div class="container">
+            <div class="row">
+                <div class="image padding-right margin-bottom animate-left">
+                    <img src="images/about-img-1.jpeg" alt="剛出爐的法式長棍麵包">
+                </div>
+                <div class="description animate-right">
+                    <div class="global-headline">
+                        <h2 class="sub-headline">
+                            純粹麥香
+                        </h2>
+                        <h3 class="headline headline-dark">匠心手作</h3>
+                        <div class="asterisk"><i class="fas fa-asterisk"></i></div>
+                    </div>
+                    <p>每一款麵包都經過多次配方調整與試烤，兼顧外皮的酥脆嚼勁與內裡的濕潤彈性，讓您與家人朋友共享安心又難忘的烘焙體驗。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 線上訂位區塊 -->
+    <section id="reservation" class="reservation">
+        <div class="container">
+            <div class="reservation__container">
+                <h4>預約內用座位</h4>
+                <form action="#" class="reservation__form" id="reservationForm">
+                    <select name="persons">
+                        <option value="1">1 位用餐</option>
+                        <option value="2">2 位用餐</option>
+                        <option value="3">3 位用餐</option>
+                        <option value="4">4 位用餐</option>
+                        <option value="5">5 位用餐</option>
+                        <option value="6">6 位用餐</option>
+                        <option value="7">7 位用餐</option>
+                    </select>
+                    <input type="date" class="reservation__date" required>
+                    <input type="time" class="reservation__time" required>
+                    <button type="submit" class="btn btn-primary submit__reservation">立即訂位</button>
+                </form>
+                <p id="reservationSuccess" style="color: #2b8a3e; text-align: center; margin-top: 1.5rem; display: none;">
+                    訂位申請已送出！我們將盡快為您保留座位。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer>
+        <div class="container">
+            <div class="back-to-top">
+                <a href="#hero" aria-label="回到頂端"><i class="fas fa-chevron-up"></i></a>
+            </div>
+            <div class="footer__content">
+                <div class="footer__content-about animate-top">
+                    <h4>關於職人烘焙坊</h4>
+                    <div class="asterisk"><i class="fas fa-asterisk"></i></div>
+                    <p>致力於傳遞手作烘焙的溫度與美好，每一份出爐的麵包與甜點，都承載著我們對食材的敬意與對品質的堅持。</p>
+                </div>
+                <div class="footer__content-divider animate-bottom">
+                    <div class="social-media">
+                        <h4>追蹤我們</h4>
+                        <ul class="social-icons">
+                            <li>
+                                <a href="#" aria-label="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" aria-label="Twitter">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" aria-label="Instagram">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" aria-label="Pinterest">
+                                    <i class="fab fa-pinterest"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="newsletter-container">
+                        <h4>訂閱電子報</h4>
+                        <form action="" class="newsletter-form" id="newsletterForm">
+                            <div class="newsletter-form-box">
+                                <input type="email" class="newsletter-input" placeholder="請輸入您的電子郵件地址…" required>
+                                <button class="newsletter-btn" type="submit" aria-label="訂閱">
+                                    <i class="fas fa-envelope"></i>
+                                </button>
+                            </div>
+                        </form>
+                        <p class="success-message" id="successMessage" style="color: #8ce99a; margin-top: 10px; display: none;">
+                          感謝您的訂閱！我們將定期為您送上最新出爐資訊與專屬優惠。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
